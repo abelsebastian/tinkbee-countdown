@@ -1,0 +1,89 @@
+.identity {
+  background: transparent;
+  text-align: center;
+  position: relative;
+}
+
+/* Add gradient accent on opposite side */
+.identity::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 800px;
+  height: 800px;
+  background: radial-gradient(
+    circle,
+    oklch(0.6 0.2 240 / 0.15) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.identity .container {
+  position: relative;
+  z-index: 1;
+}
+
+.identity-headline {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 4rem;
+  color: #FACC15;
+}
+
+.points-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.point-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(96, 165, 250, 0.4);
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.point-card:hover {
+  transform: translateY(-5px);
+  border-color: #FACC15;
+  background: rgba(250, 204, 21, 0.08);
+}
+
+.point-card p {
+  font-size: 1.4rem;
+  color: #f5f5f5;
+  line-height: 1.6;
+  font-weight: 600;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .identity {
+    padding: 2rem 1rem;
+  }
+  
+  .identity-headline {
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+  }
+  
+  .points-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .point-card {
+    padding: 1.5rem 1rem;
+  }
+  
+  .point-card p {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,74 @@
+.hero {
+  background: transparent;
+  text-align: center;
+}
+
+.brand {
+  margin-bottom: 4rem;
+}
+
+.brand-name {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #FACC15;
+  margin-bottom: 0.5rem;
+}
+
+.tagline {
+  font-size: 1rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.headline {
+  font-size: 4rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  line-height: 1.1;
+  color: #f5f5f5;
+}
+
+.subheadline {
+  font-size: 1.5rem;
+  color: #ccc;
+  margin-bottom: 0.5rem;
+}
+
+.support-line {
+  font-size: 1.2rem;
+  color: #1E90FF;
+  margin-bottom: 3rem;
+  font-weight: 500;
+}
+
+.countdown-wrapper {
+  margin: 3rem 0;
+  display: flex;
+  justify-content: center;
+}
+
+.microcopy {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+@media (max-width: 768px) {
+  .headline {
+    font-size: 2.5rem;
+  }
+  
+  .subheadline {
+    font-size: 1.2rem;
+  }
+  
+  .support-line {
+    font-size: 1rem;
+  }
+}

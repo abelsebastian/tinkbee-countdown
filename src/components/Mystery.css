@@ -1,0 +1,253 @@
+.mystery {
+  background: transparent;
+  text-align: center;
+  position: relative;
+}
+
+/* Add gradient accent */
+.mystery::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(
+    circle,
+    oklch(0.7 0.15 60 / 0.12) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.mystery .container {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+}
+
+.mystery-headline {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  color: #FACC15;
+  line-height: 1.3;
+}
+
+.mystery-intro {
+  margin-bottom: 3rem;
+}
+
+.mystery-intro p {
+  font-size: 1.5rem;
+  color: #d4d4d4;
+  margin: 0.5rem 0;
+}
+
+.mystery-intro .emphasis {
+  font-size: 2rem;
+  color: #FACC15;
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+.mystery-lines {
+  max-width: 700px;
+  margin: 3rem auto;
+}
+
+.mystery-line {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 4px solid #FACC15;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  border-radius: 8px;
+}
+
+.mystery-line:hover {
+  background: rgba(250, 204, 21, 0.08);
+  transform: translateX(10px);
+}
+
+.line-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #60a5fa;
+  min-width: 50px;
+}
+
+.mystery-line p {
+  font-size: 1.5rem;
+  color: #f5f5f5;
+  text-align: left;
+  font-weight: 500;
+}
+
+.mystery-transformation {
+  margin: 4rem 0;
+  padding: 2rem;
+  background: rgba(96, 165, 250, 0.1);
+  border-radius: 12px;
+  border: 2px solid rgba(96, 165, 250, 0.3);
+}
+
+.walk-in {
+  font-size: 1.5rem;
+  color: #d4d4d4;
+  margin-bottom: 1rem;
+}
+
+.walk-out {
+  font-size: 2rem;
+  color: #60a5fa;
+  font-weight: 700;
+}
+
+.mystery-disclaimer {
+  margin: 3rem 0;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+}
+
+.mystery-disclaimer p {
+  font-size: 1.3rem;
+  color: #a3a3a3;
+  font-style: italic;
+}
+
+.mystery-qualifier {
+  margin: 3rem 0;
+  text-align: left;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.just-this {
+  font-size: 1.5rem;
+  color: #FACC15;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.qualifier-list {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+}
+
+.qualifier-list li {
+  font-size: 1.3rem;
+  color: #f5f5f5;
+  padding: 1rem 1.5rem;
+  margin: 1rem 0;
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 3px solid #60a5fa;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.qualifier-list li:hover {
+  background: rgba(96, 165, 250, 0.1);
+  transform: translateX(5px);
+}
+
+.for-you {
+  font-size: 1.8rem;
+  color: #FACC15;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.mystery-closing {
+  font-size: 2rem;
+  color: #60a5fa;
+  font-weight: 700;
+  margin-top: 4rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+  .mystery {
+    padding: 2rem 1rem;
+  }
+  
+  .mystery-headline {
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+  }
+  
+  .mystery-intro p {
+    font-size: 1.1rem;
+  }
+  
+  .mystery-intro .emphasis {
+    font-size: 1.5rem;
+  }
+  
+  .mystery-lines {
+    max-width: 100%;
+  }
+  
+  .mystery-line {
+    gap: 0.75rem;
+    padding: 1rem;
+    margin: 1.5rem 0;
+  }
+  
+  .line-number {
+    font-size: 1.25rem;
+    min-width: 35px;
+  }
+  
+  .mystery-line p {
+    font-size: 1rem;
+  }
+  
+  .mystery-transformation {
+    padding: 1.5rem;
+    margin: 2rem 0;
+  }
+  
+  .walk-in {
+    font-size: 1.1rem;
+  }
+  
+  .walk-out {
+    font-size: 1.5rem;
+  }
+  
+  .mystery-disclaimer p {
+    font-size: 1rem;
+  }
+  
+  .just-this {
+    font-size: 1.2rem;
+  }
+  
+  .qualifier-list li {
+    font-size: 1rem;
+    padding: 0.875rem 1rem;
+  }
+  
+  .for-you {
+    font-size: 1.3rem;
+  }
+  
+  .mystery-closing {
+    font-size: 1.3rem;
+    margin-top: 2rem;
+  }
+}
+

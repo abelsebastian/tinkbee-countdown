@@ -1,0 +1,91 @@
+.tension {
+  background: transparent;
+  text-align: center;
+  position: relative;
+  margin-top: -15vh;
+  padding-top: 2rem;
+}
+
+/* Add subtle gradient accent */
+.tension::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(
+    circle,
+    oklch(0.7 0.15 60 / 0.15) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.tension .container {
+  position: relative;
+  z-index: 1;
+}
+
+.statements {
+  margin-bottom: 3rem;
+}
+
+.statement {
+  font-size: 1.8rem;
+  margin: 2rem 0;
+  color: #e5e5e5;
+  opacity: 0;
+  animation: fadeInUp 0.8s ease forwards;
+  font-weight: 500;
+  line-height: 1.5;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.statement:nth-child(even) {
+  color: #FACC15;
+  font-weight: 600;
+}
+
+.closing-line {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #60a5fa;
+  margin-top: 4rem;
+  line-height: 1.6;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .tension {
+    margin-top: -10vh;
+    padding: 2rem 1rem;
+  }
+  
+  .statement {
+    font-size: 1.1rem;
+    margin: 1.5rem 0;
+  }
+  
+  .closing-line {
+    font-size: 1.2rem;
+    margin-top: 2rem;
+  }
+}

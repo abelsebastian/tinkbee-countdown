@@ -1,0 +1,127 @@
+/* Mobile-specific fixes for Android and iOS */
+
+/* Prevent text size adjustment on orientation change */
+html {
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Improve touch targets */
+button,
+a,
+input,
+select,
+textarea {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Prevent horizontal scroll */
+body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* Better tap highlighting */
+* {
+  -webkit-tap-highlight-color: rgba(250, 204, 21, 0.2);
+}
+
+/* Improve button touch feedback */
+button:active,
+a:active {
+  opacity: 0.8;
+}
+
+/* Mobile viewport fixes */
+@media (max-width: 768px) {
+  /* Ensure full viewport height on mobile */
+  .app {
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+  }
+  
+  /* Better spacing for mobile */
+  section {
+    scroll-margin-top: 60px;
+  }
+  
+  /* Improve readability */
+  body {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  
+  /* Better form inputs on mobile */
+  input,
+  textarea,
+  select {
+    font-size: 16px !important; /* Prevents zoom on iOS */
+  }
+  
+  /* Improve countdown visibility on mobile */
+  .countdown-wrapper {
+    transform: scale(0.85);
+    transform-origin: center;
+  }
+  
+  /* Better modal on mobile */
+  .modal-overlay {
+    align-items: flex-start;
+    padding-top: 2rem;
+  }
+  
+  /* Improve navigation on mobile */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+}
+
+/* Extra small devices (phones in portrait) */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 0.75rem;
+  }
+  
+  h1 {
+    font-size: 2rem !important;
+  }
+  
+  h2 {
+    font-size: 1.5rem !important;
+  }
+  
+  h3 {
+    font-size: 1.25rem !important;
+  }
+  
+  p {
+    font-size: 0.95rem;
+  }
+  
+  .btn-primary {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* Landscape mode on mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+  section {
+    min-height: auto;
+    padding: 2rem 1rem;
+  }
+  
+  .hero {
+    min-height: auto;
+  }
+}
