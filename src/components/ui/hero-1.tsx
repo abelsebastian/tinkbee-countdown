@@ -3,6 +3,8 @@ import { Dialog, DialogContent } from '@/components/ui/dialog'
 import { Menu, X } from 'lucide-react'
 import FlipClockCountdown from '@leenguyen/react-flip-clock-countdown'
 import '@leenguyen/react-flip-clock-countdown/dist/index.css'
+import { Canvas } from '@react-three/fiber'
+import { Bees } from './Bees'
 
 interface NavigationItem {
   name: string
@@ -306,8 +308,21 @@ export function HeroLanding(props: HeroLandingProps) {
               </div>
             </div>
           )}
-          <div className="text-center">
-            <h1 className={`${getTitleSizeClasses()} font-semibold tracking-tight text-balance text-foreground`}>
+          <div className="text-center relative">
+            {/* 3D Bees Canvas - positioned over the text */}
+            <div className="absolute inset-0 z-20 pointer-events-none" style={{ height: '800px' }}>
+              <Canvas
+                camera={{ position: [0, 0, 8], fov: 70 }}
+                style={{ width: '100%', height: '100%' }}
+              >
+                <ambientLight intensity={1.2} />
+                <directionalLight position={[5, 5, 5]} intensity={2} color="#ffffff" />
+                <pointLight position={[10, 10, 10]} intensity={1} color="#fff8dc" />
+                <hemisphereLight args={['#ffffff', '#444444', 1]} />
+                <Bees />
+              </Canvas>
+            </div>
+            <h1 className={`${getTitleSizeClasses()} font-semibold tracking-tight text-balance text-foreground relative z-10`}>
               {title}
             </h1>
             <p className="mt-6 sm:mt-8 text-base sm:text-lg font-medium text-pretty text-muted-foreground sm:text-xl/8">
